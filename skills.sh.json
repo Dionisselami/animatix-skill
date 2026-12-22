@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Pull working UI motion",
+      "description": "Search and adapt working UI animations and animated SVG icons over the Animatix MCP server instead of writing keyframes from scratch.",
+      "skills": [
+        "animatix"
+      ]
+    }
+  ]
+}
